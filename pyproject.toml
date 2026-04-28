@@ -1,0 +1,18 @@
+[project]
+name = "badou"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11.8"
+dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "gensim>=4.4.0",
+    "matplotlib>=3.10.8",
+    "numpy>=2.4.3",
+    "pandas>=3.0.1",
+    "peft>=0.18.1",
+    "requests>=2.33.1",
+    "scikit-learn>=1.8.0",
+    "torch>=2.10.0",
+    "transformers>=5.3.0",
+]
